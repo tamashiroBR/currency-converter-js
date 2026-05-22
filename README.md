@@ -22,7 +22,7 @@ Um aplicativo web elegante para conversão de moedas em tempo real utilizando a 
 1. Clone o repositório
 2. Navegue até o diretório do projeto:
    ```bash
-   cd 2-currency-converter-js
+   cd currency-converter-js
    ```
 3. Abra o arquivo `index.html` no seu navegador preferido. Não é necessário servidor local.
 
