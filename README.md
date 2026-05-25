@@ -26,13 +26,6 @@ Um aplicativo web elegante para conversão de moedas em tempo real utilizando a 
    ```
 3. Abra o arquivo `index.html` no seu navegador preferido. Não é necessário servidor local.
 
-## 🎨 Design
-
-O projeto utiliza um design moderno com:
-- Glassmorphism suave
-- Feedback visual em botões e inputs
-- Cores de alto contraste para melhor acessibilidade
-
 ## 📄 Licença
 
 Este projeto está sob a licença MIT.
